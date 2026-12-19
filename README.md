@@ -17,7 +17,7 @@ Open to internships and junior roles. Portfolio: **[yahyalendani.me](https://yah
 
 ## Tools I reach for
 
-- **Languages:** Python, TypeScript, JavaScript, Kotlin, SQL, PowerShell, Bash
+- **Languages:** Python, TypeScript, JavaScript, SQL, PowerShell, Bash
 - **Web and apps:** FastAPI, Next.js, React, Tailwind CSS, Kotlin Multiplatform
 - **Data and ML:** Pandas, Polars, scikit-learn, LightGBM, PyTorch
 - **Backend and infra:** PostgreSQL, SQLite, Redis Streams, Supabase, Docker, GitHub Actions
